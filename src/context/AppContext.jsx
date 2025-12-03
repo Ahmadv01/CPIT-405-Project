@@ -11,7 +11,6 @@ export function AppProvider({ children }) {
         targetWeight: 70,
     });
 
-    // Load from local storage on mount (optional persistence)
     useEffect(() => {
         const storedMeals = localStorage.getItem("meals");
         const storedWorkouts = localStorage.getItem("workouts");
@@ -22,7 +21,6 @@ export function AppProvider({ children }) {
         if (storedGoals) setGoals(JSON.parse(storedGoals));
     }, []);
 
-    // Save to local storage on change
     useEffect(() => {
         localStorage.setItem("meals", JSON.stringify(meals));
         localStorage.setItem("workouts", JSON.stringify(workouts));
