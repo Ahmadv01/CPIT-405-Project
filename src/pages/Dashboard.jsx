@@ -5,14 +5,12 @@ import { useApp } from "../context/AppContext";
 export default function Dashboard() {
   const { meals, workouts, goals } = useApp();
 
-  // Calculate daily totals
   const today = new Date().toDateString();
   const todaysMeals = meals.filter(meal => new Date(meal.date).toDateString() === today);
 
   const caloriesConsumed = todaysMeals.reduce((sum, meal) => sum + meal.calories, 0);
   const proteinConsumed = todaysMeals.reduce((sum, meal) => sum + meal.protein, 0);
 
-  // Calculate weekly workouts
   const oneWeekAgo = new Date();
   oneWeekAgo.setDate(oneWeekAgo.getDate() - 7);
   const weeklyWorkouts = workouts.filter(workout => new Date(workout.date) > oneWeekAgo).length;
@@ -25,9 +23,7 @@ export default function Dashboard() {
           <p className="mt-2 text-slate-400">Here's your daily overview.</p>
         </div>
 
-        {/* Quick Stats Grid */}
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4 mb-8 animate-slide-up">
-          {/* Calories Card */}
           <div className="bg-white/5 border border-white/10 rounded-xl backdrop-blur-sm overflow-hidden hover:bg-white/10 transition-all duration-300">
             <div className="p-5">
               <div className="flex items-center">
@@ -55,7 +51,6 @@ export default function Dashboard() {
             </div>
           </div>
 
-          {/* Protein Card */}
           <div className="bg-white/5 border border-white/10 rounded-xl backdrop-blur-sm overflow-hidden hover:bg-white/10 transition-all duration-300">
             <div className="p-5">
               <div className="flex items-center">
@@ -83,7 +78,6 @@ export default function Dashboard() {
             </div>
           </div>
 
-          {/* Workouts Card */}
           <div className="bg-white/5 border border-white/10 rounded-xl backdrop-blur-sm overflow-hidden hover:bg-white/10 transition-all duration-300">
             <div className="p-5">
               <div className="flex items-center">
@@ -109,7 +103,6 @@ export default function Dashboard() {
             </div>
           </div>
 
-          {/* Weight Card */}
           <div className="bg-white/5 border border-white/10 rounded-xl backdrop-blur-sm overflow-hidden hover:bg-white/10 transition-all duration-300">
             <div className="p-5">
               <div className="flex items-center">
@@ -136,9 +129,7 @@ export default function Dashboard() {
           </div>
         </div>
 
-        {/* Recent Activity Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 animate-fade-in">
-          {/* Recent Meals */}
           <div className="bg-white/5 border border-white/10 rounded-xl backdrop-blur-sm overflow-hidden">
             <div className="px-4 py-5 sm:px-6 border-b border-white/10 flex justify-between items-center">
               <h3 className="text-lg leading-6 font-medium text-white">Recent Meals</h3>
@@ -177,7 +168,6 @@ export default function Dashboard() {
             </ul>
           </div>
 
-          {/* Recent Workouts */}
           <div className="bg-white/5 border border-white/10 rounded-xl backdrop-blur-sm overflow-hidden">
             <div className="px-4 py-5 sm:px-6 border-b border-white/10 flex justify-between items-center">
               <h3 className="text-lg leading-6 font-medium text-white">Recent Workouts</h3>

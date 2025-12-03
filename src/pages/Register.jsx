@@ -172,12 +172,10 @@ export default function Register() {
                 }
             `}</style>
 
-            {/* Animated background blobs */}
             <div className="absolute top-0 left-0 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-glow"></div>
             <div className="absolute bottom-0 right-0 w-96 h-96 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-glow" style={{ animationDelay: '2s' }}></div>
             <div className="absolute top-1/2 left-1/2 w-96 h-96 bg-pink-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-glow" style={{ animationDelay: '4s' }}></div>
 
-            {/* Left Side - Benefits */}
             <div className="hidden lg:flex flex-1 items-center justify-center p-16 relative z-10">
                 <div className="max-w-lg animate-fade-in">
                     <h2 className="font-display text-6xl text-white mb-8 leading-tight tracking-tight">
@@ -239,9 +237,7 @@ export default function Register() {
                 </div>
             </div>
 
-            {/* Right Side - Form */}
             <div className="flex-1 flex flex-col justify-center px-8 sm:px-12 lg:px-24 relative z-10">
-                {/* Brand */}
                 <div className="mb-12 animate-slide-down">
                     <div className="flex items-center gap-3 mb-2">
                         <div className="w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center text-2xl transform rotate-6 shadow-lg">
@@ -254,7 +250,6 @@ export default function Register() {
                     <p className="text-slate-400 text-sm tracking-wide uppercase">Track. Train. Transform.</p>
                 </div>
 
-                {/* Welcome */}
                 <div className="mb-10 animate-slide-down-delay">
                     <h2 className="font-display text-5xl text-white mb-3 tracking-tight">
                         START YOUR JOURNEY
@@ -262,7 +257,6 @@ export default function Register() {
                     <p className="text-slate-400 text-lg">Create an account and begin transforming today</p>
                 </div>
 
-                {/* Form */}
                 <form onSubmit={handleRegister} className="space-y-6 max-w-md animate-slide-up">
                     {error && (
                         <div className="bg-red-500/10 border border-red-500/30 text-red-400 px-4 py-3 rounded-xl text-sm">

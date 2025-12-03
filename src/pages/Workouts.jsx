@@ -2,7 +2,6 @@ import { useState } from "react";
 import Layout from "../components/common/Layout";
 import { useApp } from "../context/AppContext";
 
-// Popular workout types with estimated calories per minute
 const POPULAR_WORKOUTS = [
     { name: "Running", icon: "🏃", caloriesPerMin: 10 },
     { name: "Cycling", icon: "🚴", caloriesPerMin: 8 },
@@ -37,7 +36,6 @@ export default function Workouts() {
         setFormData({ ...formData, type: workout.name });
         setShowWorkoutModal(false);
         setShowCustomInput(false);
-        // Auto-calculate calories if duration is already set
         if (formData.duration) {
             const estimatedCalories = Math.round(parseInt(formData.duration) * workout.caloriesPerMin);
             setFormData(prev => ({ ...prev, caloriesBurned: estimatedCalories.toString() }));
@@ -61,7 +59,6 @@ export default function Workouts() {
         const duration = e.target.value;
         setFormData({ ...formData, duration });
         
-        // Auto-calculate calories if workout type is selected and has a known workout
         if (duration && formData.type) {
             const workout = POPULAR_WORKOUTS.find(w => w.name === formData.type);
             if (workout) {
@@ -94,7 +91,6 @@ export default function Workouts() {
             <div className="px-4 py-6 sm:px-0">
                 <h1 className="text-3xl font-display font-bold text-white mb-6 animate-slide-down">Workout Tracker</h1>
 
-                {/* Add Workout Form */}
                 <div className="bg-white/5 border border-white/10 rounded-xl backdrop-blur-sm p-6 mb-8 animate-slide-up">
                     <h2 className="text-xl font-semibold text-white mb-4">Log a Workout</h2>
                     <form onSubmit={handleSubmit} className="grid grid-cols-1 gap-4 sm:grid-cols-4 items-end">
@@ -145,7 +141,6 @@ export default function Workouts() {
                     </form>
                 </div>
 
-                {/* Workout Selection Modal */}
                 {showWorkoutModal && (
                     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-fade-in" onClick={() => setShowWorkoutModal(false)}>
                         <div className="bg-slate-800 border border-white/20 rounded-2xl shadow-2xl max-w-2xl w-full max-h-[80vh] overflow-hidden animate-slide-up" onClick={(e) => e.stopPropagation()}>
@@ -193,7 +188,6 @@ export default function Workouts() {
                     </div>
                 )}
 
-                {/* Custom Workout Input Modal */}
                 {showCustomInput && (
                     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-fade-in" onClick={() => { setShowCustomInput(false); setCustomWorkoutName(""); }}>
                         <div className="bg-slate-800 border border-white/20 rounded-2xl shadow-2xl max-w-md w-full animate-slide-up" onClick={(e) => e.stopPropagation()}>
@@ -242,7 +236,6 @@ export default function Workouts() {
                     </div>
                 )}
 
-                {/* Workout Statistics */}
                 {workouts.length > 0 && (
                     <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8 animate-fade-in">
                         <div className="bg-white/5 border border-white/10 rounded-xl backdrop-blur-sm p-4">
@@ -285,7 +278,6 @@ export default function Workouts() {
                     </div>
                 )}
 
-                {/* Workout History */}
                 <div className="bg-white/5 border border-white/10 rounded-xl backdrop-blur-sm p-6 animate-fade-in">
                     <h2 className="text-xl font-semibold text-white mb-4">Workout History</h2>
                     {workouts.length === 0 ? (

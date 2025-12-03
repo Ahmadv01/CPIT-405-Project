@@ -147,7 +147,6 @@ body {
     animation: shimmer 2s ease-in-out infinite;
 }
 
-/* Remove old number input spinners for modern look */
 input[type="number"] {
     -moz-appearance: textfield;
 }

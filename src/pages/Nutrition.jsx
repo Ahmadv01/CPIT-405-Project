@@ -50,12 +50,11 @@ export default function Nutrition() {
             date: new Date().toISOString(),
         };
         addMeal(newMeal);
-        setResults([]); // Clear results after adding
+        setResults([]); 
         setQuery("");
         setError(null);
     };
 
-    // Calculate totals for today
     const today = new Date().toDateString();
     const todaysMeals = meals.filter(meal => new Date(meal.date).toDateString() === today);
     const totalCalories = todaysMeals.reduce((sum, meal) => sum + (meal.calories || 0), 0);
@@ -68,7 +67,6 @@ export default function Nutrition() {
             <div className="px-4 py-6 sm:px-0">
                 <h1 className="text-3xl font-display font-bold text-white mb-6 animate-slide-down">Nutrition Tracker</h1>
 
-                {/* Search Section */}
                 <div className="bg-white/5 border border-white/10 rounded-xl backdrop-blur-sm p-6 mb-8 animate-slide-up">
                     <h2 className="text-xl font-semibold text-white mb-4">Add a Meal</h2>
                     <form onSubmit={handleSearch} className="flex gap-4">
@@ -88,14 +86,12 @@ export default function Nutrition() {
                         </button>
                     </form>
 
-                    {/* Error Message */}
                     {error && (
                         <div className="mt-4 p-4 bg-red-500/10 border border-red-500/30 rounded-xl">
                             <p className="text-red-400 text-sm">{error}</p>
                         </div>
                     )}
 
-                    {/* Search Results */}
                     {results.length > 0 && (
                         <div className="mt-6 border-t border-white/10 pt-4">
                             <h3 className="text-lg font-medium text-white mb-3">
@@ -147,7 +143,6 @@ export default function Nutrition() {
                         </div>
                     )}
 
-                    {/* Loading State */}
                     {loading && (
                         <div className="mt-6 flex items-center justify-center py-8">
                             <div className="flex flex-col items-center gap-3">
@@ -158,7 +153,6 @@ export default function Nutrition() {
                     )}
                 </div>
 
-                {/* Daily Summary Cards */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8 animate-fade-in">
                     <div className="bg-white/5 border border-white/10 rounded-xl backdrop-blur-sm p-4">
                         <div className="flex items-center gap-3">
@@ -206,7 +200,6 @@ export default function Nutrition() {
                     </div>
                 </div>
 
-                {/* Daily Log */}
                 <div className="bg-white/5 border border-white/10 rounded-xl backdrop-blur-sm p-6 animate-fade-in">
                     <div className="flex justify-between items-center mb-4">
                         <h2 className="text-xl font-semibold text-white">Today's Meals</h2>
