@@ -32,7 +32,6 @@ npm install
 ```
 
 3. Set up environment variables:
-   - Copy `.env.example` to `.env`
    - Add your Firebase configuration
    - Add your USDA API key:
      ```
@@ -82,38 +81,3 @@ src/
 └── ...
 ```
 
-## Available Scripts
-
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build
-- `npm run lint` - Run ESLint
-
-## Features in Detail
-
-### Nutrition Tracker
-- Search for foods using the USDA database
-- View detailed nutrition information (calories, protein, carbs, fat, fiber, sugar)
-- Log meals and track daily nutrition goals
-- View daily summary statistics
-
-### Workout Tracker
-- Log workouts with type, duration, and calories burned
-- View workout history
-- Track total workout statistics
-
-### Dashboard
-- Quick overview of daily nutrition and workout stats
-- Recent meals and workouts
-- Progress towards goals
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Submit a pull request
-
-## License
-
-This project is for educational purposes.
