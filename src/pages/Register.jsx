@@ -60,7 +60,7 @@ export default function Register() {
     const strength = getPasswordStrength();
 
     return (
-        <div className="min-h-screen flex bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 relative overflow-hidden">
+        <div className="min-h-screen flex bg-linear-to-br from-slate-900 via-purple-900 to-slate-900 relative overflow-hidden">
             <div className="absolute top-0 left-0 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-glow"></div>
             <div className="absolute bottom-0 right-0 w-96 h-96 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-glow" style={{ animationDelay: '2s' }}></div>
             <div className="absolute top-1/2 left-1/2 w-96 h-96 bg-pink-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-glow" style={{ animationDelay: '4s' }}></div>
@@ -69,14 +69,14 @@ export default function Register() {
                 <div className="max-w-lg animate-fade-in">
                     <h2 className="font-display text-6xl text-white mb-8 leading-tight tracking-tight">
                         TRANSFORM YOUR{' '}
-                        <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+                        <span className="bg-linear-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
                             FITNESS JOURNEY
                         </span>
                     </h2>
 
                     <div className="space-y-6">
                         <div className="flex items-start gap-4 animate-slide-right-1">
-                            <div className="w-14 h-14 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-xl flex items-center justify-center text-3xl flex-shrink-0 border border-purple-500/20">
+                            <div className="w-14 h-14 bg-linear-to-br from-purple-500/20 to-pink-500/20 rounded-xl flex items-center justify-center text-3xl shrink-0 border border-purple-500/20">
                                 📊
                             </div>
                             <div>
@@ -88,7 +88,7 @@ export default function Register() {
                         </div>
 
                         <div className="flex items-start gap-4 animate-slide-right-2">
-                            <div className="w-14 h-14 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-xl flex items-center justify-center text-3xl flex-shrink-0 border border-purple-500/20">
+                            <div className="w-14 h-14 bg-linear-to-br from-purple-500/20 to-pink-500/20 rounded-xl flex items-center justify-center text-3xl shrink-0 border border-purple-500/20">
                                 🎯
                             </div>
                             <div>
@@ -100,7 +100,7 @@ export default function Register() {
                         </div>
 
                         <div className="flex items-start gap-4 animate-slide-right-3">
-                            <div className="w-14 h-14 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-xl flex items-center justify-center text-3xl flex-shrink-0 border border-purple-500/20">
+                            <div className="w-14 h-14 bg-linear-to-br from-purple-500/20 to-pink-500/20 rounded-xl flex items-center justify-center text-3xl shrink-0 border border-purple-500/20">
                                 🍎
                             </div>
                             <div>
@@ -112,7 +112,7 @@ export default function Register() {
                         </div>
 
                         <div className="flex items-start gap-4 animate-slide-right-4">
-                            <div className="w-14 h-14 bg-gradient-to-br from-purple-500/20 to-pink-500/20 rounded-xl flex items-center justify-center text-3xl flex-shrink-0 border border-purple-500/20">
+                            <div className="w-14 h-14 bg-linear-to-br from-purple-500/20 to-pink-500/20 rounded-xl flex items-center justify-center text-3xl shrink-0 border border-purple-500/20">
                                 📈
                             </div>
                             <div>
@@ -129,10 +129,10 @@ export default function Register() {
             <div className="flex-1 flex flex-col justify-center px-8 sm:px-12 lg:px-24 relative z-10">
                 <div className="mb-12 animate-slide-down">
                     <div className="flex items-center gap-3 mb-2">
-                        <div className="w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center text-2xl transform rotate-6 shadow-lg">
+                        <div className="w-12 h-12 bg-linear-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center text-2xl transform rotate-6 shadow-lg">
                             💪
                         </div>
-                        <h1 className="font-display text-4xl bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+                        <h1 className="font-display text-4xl bg-linear-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
                             FITTRACK
                         </h1>
                     </div>
@@ -180,10 +180,10 @@ export default function Register() {
                             required
                         />
                         <div className="flex gap-1 mt-2">
-                            <div className={`h-1 flex-1 rounded-full transition-all duration-300 ${strength >= 1 ? 'bg-gradient-to-r from-purple-500 to-pink-500' : 'bg-white/10'}`}></div>
-                            <div className={`h-1 flex-1 rounded-full transition-all duration-300 ${strength >= 2 ? 'bg-gradient-to-r from-purple-500 to-pink-500' : 'bg-white/10'}`}></div>
-                            <div className={`h-1 flex-1 rounded-full transition-all duration-300 ${strength >= 3 ? 'bg-gradient-to-r from-purple-500 to-pink-500' : 'bg-white/10'}`}></div>
-                            <div className={`h-1 flex-1 rounded-full transition-all duration-300 ${strength >= 4 ? 'bg-gradient-to-r from-purple-500 to-pink-500' : 'bg-white/10'}`}></div>
+                            <div className={`h-1 flex-1 rounded-full transition-all duration-300 ${strength >= 1 ? 'bg-linear-to-r from-purple-500 to-pink-500' : 'bg-white/10'}`}></div>
+                            <div className={`h-1 flex-1 rounded-full transition-all duration-300 ${strength >= 2 ? 'bg-linear-to-r from-purple-500 to-pink-500' : 'bg-white/10'}`}></div>
+                            <div className={`h-1 flex-1 rounded-full transition-all duration-300 ${strength >= 3 ? 'bg-linear-to-r from-purple-500 to-pink-500' : 'bg-white/10'}`}></div>
+                            <div className={`h-1 flex-1 rounded-full transition-all duration-300 ${strength >= 4 ? 'bg-linear-to-r from-purple-500 to-pink-500' : 'bg-white/10'}`}></div>
                         </div>
                     </div>
 
@@ -204,7 +204,7 @@ export default function Register() {
                     <button
                         type="submit"
                         disabled={loading}
-                        className="w-full px-6 py-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-bold text-sm uppercase tracking-wider rounded-xl hover:shadow-2xl hover:shadow-purple-500/50 hover:-translate-y-0.5 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none relative overflow-hidden shimmer-effect"
+                        className="w-full px-6 py-4 bg-linear-to-r from-purple-600 to-pink-600 text-white font-bold text-sm uppercase tracking-wider rounded-xl hover:shadow-2xl hover:shadow-purple-500/50 hover:-translate-y-0.5 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none relative overflow-hidden shimmer-effect"
                     >
                         {loading ? "Creating Account..." : "Create Account"}
                     </button>

@@ -69,7 +69,7 @@ export default function Goals() {
                         <div className="flex items-center gap-4">
                             <button
                                 type="submit"
-                                className="px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-bold rounded-xl hover:shadow-lg hover:shadow-purple-500/30 hover:-translate-y-0.5 transition-all duration-300"
+                                className="px-6 py-3 bg-linear-to-r from-purple-600 to-pink-600 text-white font-bold rounded-xl hover:shadow-lg hover:shadow-purple-500/30 hover:-translate-y-0.5 transition-all duration-300"
                             >
                                 Save Goals
                             </button>

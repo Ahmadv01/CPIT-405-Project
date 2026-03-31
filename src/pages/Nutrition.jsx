@@ -20,7 +20,7 @@ export default function Nutrition() {
         setLoading(true);
         setError(null);
         setResults([]);
-        
+
         try {
             const foods = await searchFood(query);
             if (foods.length === 0) {
@@ -50,7 +50,7 @@ export default function Nutrition() {
             date: new Date().toISOString(),
         };
         addMeal(newMeal);
-        setResults([]); 
+        setResults([]);
         setQuery("");
         setError(null);
     };
@@ -80,7 +80,7 @@ export default function Nutrition() {
                         <button
                             type="submit"
                             disabled={loading}
-                            className="px-6 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-bold rounded-xl hover:shadow-lg hover:shadow-purple-500/30 hover:-translate-y-0.5 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+                            className="px-6 py-3 bg-linear-to-r from-purple-600 to-pink-600 text-white font-bold rounded-xl hover:shadow-lg hover:shadow-purple-500/30 hover:-translate-y-0.5 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
                         >
                             {loading ? "Searching..." : "Search"}
                         </button>
@@ -133,7 +133,7 @@ export default function Nutrition() {
                                         </div>
                                         <button
                                             onClick={() => handleAddFood(food)}
-                                            className="ml-4 px-4 py-2 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-medium rounded-lg hover:shadow-lg hover:shadow-purple-500/30 hover:-translate-y-0.5 transition-all duration-300 text-sm"
+                                            className="ml-4 px-4 py-2 bg-linear-to-r from-purple-600 to-pink-600 text-white font-medium rounded-lg hover:shadow-lg hover:shadow-purple-500/30 hover:-translate-y-0.5 transition-all duration-300 text-sm"
                                         >
                                             Add
                                         </button>

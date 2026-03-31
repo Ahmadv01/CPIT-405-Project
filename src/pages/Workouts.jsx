@@ -58,7 +58,7 @@ export default function Workouts() {
     const handleDurationChange = (e) => {
         const duration = e.target.value;
         setFormData({ ...formData, duration });
-        
+
         if (duration && formData.type) {
             const workout = POPULAR_WORKOUTS.find(w => w.name === formData.type);
             if (workout) {
@@ -133,7 +133,7 @@ export default function Workouts() {
                             <button
                                 type="submit"
                                 disabled={!formData.type || !formData.duration || !formData.caloriesBurned}
-                                className="w-full sm:w-auto px-6 py-3 bg-gradient-to-r from-green-600 to-teal-600 text-white font-bold rounded-xl hover:shadow-lg hover:shadow-green-500/30 hover:-translate-y-0.5 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0"
+                                className="w-full sm:w-auto px-6 py-3 bg-linear-to-r from-green-600 to-teal-600 text-white font-bold rounded-xl hover:shadow-lg hover:shadow-green-500/30 hover:-translate-y-0.5 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0"
                             >
                                 Log Workout
                             </button>
@@ -173,7 +173,7 @@ export default function Workouts() {
                                 </div>
                                 <button
                                     onClick={handleCustomWorkout}
-                                    className="w-full p-4 bg-gradient-to-r from-purple-500/20 to-pink-500/20 border border-purple-500/30 rounded-xl hover:from-purple-500/30 hover:to-pink-500/30 transition-all duration-200 text-left"
+                                    className="w-full p-4 bg-linear-to-r from-purple-500/20 to-pink-500/20 border border-purple-500/30 rounded-xl hover:from-purple-500/30 hover:to-pink-500/30 transition-all duration-200 text-left"
                                 >
                                     <div className="flex items-center gap-3">
                                         <span className="text-2xl">✏️</span>
@@ -220,7 +220,7 @@ export default function Workouts() {
                                     <button
                                         onClick={handleCustomSubmit}
                                         disabled={!customWorkoutName.trim()}
-                                        className="flex-1 px-4 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-medium rounded-xl hover:shadow-lg hover:shadow-purple-500/30 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+                                        className="flex-1 px-4 py-3 bg-linear-to-r from-purple-600 to-pink-600 text-white font-medium rounded-xl hover:shadow-lg hover:shadow-purple-500/30 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
                                     >
                                         Add
                                     </button>
@@ -291,35 +291,35 @@ export default function Workouts() {
                             {workouts
                                 .sort((a, b) => new Date(b.date) - new Date(a.date))
                                 .map((workout) => (
-                                <li key={workout.id} className="py-4 flex justify-between items-center hover:bg-white/5 rounded-lg px-3 transition-all duration-200 border border-transparent hover:border-white/10">
-                                    <div className="flex-1">
-                                        <p className="font-medium text-white mb-1">{workout.type}</p>
-                                        <div className="flex flex-wrap gap-3 text-xs text-slate-400">
-                                            <span className="flex items-center gap-1">
-                                                <span className="text-blue-400">⏱️</span>
-                                                {workout.duration} mins
-                                            </span>
-                                            <span className="flex items-center gap-1">
-                                                <span className="text-orange-400">🔥</span>
-                                                {workout.caloriesBurned} kcal burned
-                                            </span>
-                                            <span className="text-slate-500">
-                                                {new Date(workout.date).toLocaleDateString('en-US', { 
-                                                    weekday: 'short', 
-                                                    month: 'short', 
-                                                    day: 'numeric' 
-                                                })}
-                                            </span>
+                                    <li key={workout.id} className="py-4 flex justify-between items-center hover:bg-white/5 rounded-lg px-3 transition-all duration-200 border border-transparent hover:border-white/10">
+                                        <div className="flex-1">
+                                            <p className="font-medium text-white mb-1">{workout.type}</p>
+                                            <div className="flex flex-wrap gap-3 text-xs text-slate-400">
+                                                <span className="flex items-center gap-1">
+                                                    <span className="text-blue-400">⏱️</span>
+                                                    {workout.duration} mins
+                                                </span>
+                                                <span className="flex items-center gap-1">
+                                                    <span className="text-orange-400">🔥</span>
+                                                    {workout.caloriesBurned} kcal burned
+                                                </span>
+                                                <span className="text-slate-500">
+                                                    {new Date(workout.date).toLocaleDateString('en-US', {
+                                                        weekday: 'short',
+                                                        month: 'short',
+                                                        day: 'numeric'
+                                                    })}
+                                                </span>
+                                            </div>
                                         </div>
-                                    </div>
-                                    <button
-                                        onClick={() => deleteWorkout(workout.id)}
-                                        className="ml-4 px-3 py-2 bg-red-500/10 text-red-400 hover:bg-red-500/20 rounded-lg text-sm font-medium transition-all duration-200 border border-red-500/20 hover:border-red-500/40"
-                                    >
-                                        Remove
-                                    </button>
-                                </li>
-                            ))}
+                                        <button
+                                            onClick={() => deleteWorkout(workout.id)}
+                                            className="ml-4 px-3 py-2 bg-red-500/10 text-red-400 hover:bg-red-500/20 rounded-lg text-sm font-medium transition-all duration-200 border border-red-500/20 hover:border-red-500/40"
+                                        >
+                                            Remove
+                                        </button>
+                                    </li>
+                                ))}
                         </ul>
                     )}
                 </div>
