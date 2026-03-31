@@ -39,95 +39,6 @@ export default function Login() {
 
     return (
         <div className="min-h-screen flex bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 relative overflow-hidden">
-            <style>{`
-                @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@300;400;500;600;700&display=swap');
-                
-                body {
-                    font-family: 'Inter', sans-serif;
-                }
-                
-                .font-display {
-                    font-family: 'Archivo Black', sans-serif;
-                }
-                
-                @keyframes float {
-                    0%, 100% { transform: translateY(0px) rotate(0deg); }
-                    50% { transform: translateY(-20px) rotate(5deg); }
-                }
-                
-                @keyframes slideDown {
-                    from {
-                        opacity: 0;
-                        transform: translateY(-30px);
-                    }
-                    to {
-                        opacity: 1;
-                        transform: translateY(0);
-                    }
-                }
-                
-                @keyframes slideUp {
-                    from {
-                        opacity: 0;
-                        transform: translateY(30px);
-                    }
-                    to {
-                        opacity: 1;
-                        transform: translateY(0);
-                    }
-                }
-                
-                @keyframes fadeIn {
-                    from { opacity: 0; transform: scale(0.95); }
-                    to { opacity: 1; transform: scale(1); }
-                }
-                
-                @keyframes pulse-glow {
-                    0%, 100% { opacity: 0.3; transform: scale(1); }
-                    50% { opacity: 0.5; transform: scale(1.1); }
-                }
-                
-                @keyframes shimmer {
-                    0% { left: -100%; }
-                    100% { left: 100%; }
-                }
-                
-                .animate-float {
-                    animation: float 6s ease-in-out infinite;
-                }
-                
-                .animate-slide-down {
-                    animation: slideDown 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-                }
-                
-                .animate-slide-down-delay {
-                    animation: slideDown 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.1s backwards;
-                }
-                
-                .animate-slide-up {
-                    animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s backwards;
-                }
-                
-                .animate-fade-in {
-                    animation: fadeIn 1s ease 0.5s backwards;
-                }
-                
-                .animate-pulse-glow {
-                    animation: pulse-glow 8s ease-in-out infinite;
-                }
-                
-                .shimmer-effect::before {
-                    content: '';
-                    position: absolute;
-                    top: 0;
-                    left: -100%;
-                    width: 100%;
-                    height: 100%;
-                    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
-                    animation: shimmer 2s ease-in-out infinite;
-                }
-            `}</style>
-
             <div className="absolute top-0 right-0 w-96 h-96 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-glow"></div>
             <div className="absolute bottom-0 left-0 w-96 h-96 bg-pink-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-glow" style={{ animationDelay: '2s' }}></div>
             <div className="absolute top-1/2 left-1/2 w-96 h-96 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-pulse-glow" style={{ animationDelay: '4s' }}></div>
@@ -240,19 +151,19 @@ export default function Login() {
                     <div className="grid grid-cols-3 gap-8 max-w-lg mx-auto">
                         <div>
                             <div className="font-display text-4xl bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent mb-2">
-                                500K+
+                                10000K+
                             </div>
                             <div className="text-slate-500 text-xs uppercase tracking-wider">Active Users</div>
                         </div>
                         <div>
                             <div className="font-display text-4xl bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent mb-2">
-                                10M+
+                                10000K+
                             </div>
                             <div className="text-slate-500 text-xs uppercase tracking-wider">Workouts Logged</div>
                         </div>
                         <div>
                             <div className="font-display text-4xl bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent mb-2">
-                                95%
+                                195%
                             </div>
                             <div className="text-slate-500 text-xs uppercase tracking-wider">Success Rate</div>
                         </div>
